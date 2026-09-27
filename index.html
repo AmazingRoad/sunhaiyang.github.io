@@ -19,7 +19,6 @@
     <div class="nav-container">
       <div class="nav-brand">Haiyang Sun</div>
       <div class="nav-links">
-        <a href="#about">About</a>
         <a href="#news">News</a>
         <a href="#publications">Publications</a>
         <a href="#competition">Competition</a>
@@ -29,109 +28,80 @@
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="hero-content">
-      <div class="hero-text">
-        <h1 class="hero-title">Haiyang Sun | 孙海洋</h1>
-        <p class="hero-subtitle">
-          Algorithm Specialist at Xiaomi EV<br>
-          World Model Researcher for Autonomous Driving
-        </p>
-        <div class="hero-links">
-          <a href="mailto:AmazingRoad@163.com" class="btn btn-primary">Email</a>
-          <a href="https://github.com/wm-research" class="btn btn-secondary">GitHub</a>
-          <a href="https://scholar.google.com/citations?user=SYbFNsIAAAAJ&hl=zh-CN" class="btn btn-secondary">Scholar</a>
+  <!-- Profile and News -->
+  <section class="hero overview" aria-labelledby="profile-title">
+    <div class="container overview-grid">
+      <div class="profile-summary">
+        <img src="images/shy.jpeg" alt="Haiyang Sun" class="overview-photo" width="144" height="144">
+        <h1 id="profile-title">Haiyang Sun <span lang="zh">孙海洋</span></h1>
+        <p class="overview-role">Freelancer</p>
+        <p class="overview-description">Drones | Autonomous Driving | Robotics</p>
+        <div class="overview-links" aria-label="Profile links">
+          <a href="mailto:AmazingRoad@163.com">Email <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/wm-research">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://scholar.google.com/citations?user=SYbFNsIAAAAJ&hl=zh-CN">Scholar <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="hero-image">
-        <div class="image-frame">
-          <img src="images/shy.jpeg" alt="Profile Photo" class="profile-img">
+      <div id="news" class="overview-news">
+        <div class="overview-news-heading">
+          <h2>News</h2>
+          <span>Latest updates</span>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="section">
-    <div class="container">
-      <h2 class="section-title">About Me</h2>
-      <div class="about-content">
-        <p class="about-text">
-          I am an <strong>Algorithm Specialist at Xiaomi EV</strong>, working on <strong>world models for autonomous driving</strong>. 
-          I focus on turning cutting-edge research into <strong>production systems</strong>, enabling applications such as 
-          <strong>closed-loop simulation</strong>, <strong>synthetic data generation</strong>, and <strong>closed-loop training</strong>.
-        </p>
-        <p class="about-text">
-          Previously, I was the <strong>World Model Tech Lead at Li Auto</strong>, where I defined the technical roadmap 
-          and built the team from the ground up, leading to the <strong>large-scale deployment of production closed-loop simulation systems</strong>.
-        </p>
-        <p class="about-text">
-          Earlier, at <strong>Alibaba DAMO Academy</strong>, I worked on <strong>cloud-based data closed-loop algorithms</strong>, 
-          which shaped my long-term interest in <strong>scalable learning systems</strong>.
-        </p>
-        <p class="about-text">
-          I have published <strong>over 20 papers</strong> at top conferences and journals, and won multiple <strong>international challenges</strong>. 
-          I am passionate about building systems that truly work in the real world.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- News Section -->
-  <section id="news" class="section section-alt">
-    <div class="container">
-      <h2 class="section-title">News</h2>
-      <div class="news-grid">
+      <div class="news-grid" tabindex="0" role="region" aria-label="News archive">
+        <div class="news-item">
+          <span class="news-date">2026/09/26</span>
+          <span class="news-badge">🎉</span>
+          <span class="news-text">Four papers accepted by NeurIPS 2026 (<a href="https://arxiv.org/abs/2605.11594">PointForward</a>, RigRecon, RSPO, <a href="https://arxiv.org/html/2604.18486v1">OneVL</a>)</span>
+        </div>
         <div class="news-item">
           <span class="news-date">2026/08/14</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">One paper accepted by TPAMI (PPVD)</span>
+          <span class="news-text">One paper accepted by TPAMI (<a href="https://arxiv.org/abs/2601.05246">PPVD</a>)</span>
         </div>
         <div class="news-item">
           <span class="news-date">2026/06/18</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">Two papers accepted by ECCV 2026 (CausalDrive, Pondering the Way)</span>
+          <span class="news-text">Two papers accepted by ECCV 2026 (<a href="https://arxiv.org/abs/2606.15341">CausalDrive</a>, <a href="https://arxiv.org/abs/2606.29908">Pondering the Way</a>)</span>
         </div>
         <div class="news-item">
           <span class="news-date">2026/05/25</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">Released <strong>Xiaomi Auto World Model</strong> (<a href="https://jointwm.github.io/"> Joint WorldModel </a>)</span>
+          <span class="news-text">Released <strong><a href="https://arxiv.org/pdf/2605.18137">Xiaomi Auto World Model</a></strong></span>
         </div>
         <div class="news-item">
           <span class="news-date">2026/05/18</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">One paper accepted by IJCV (DivSLT)</span>
+          <span class="news-text">One paper accepted by IJCV (<a href="https://arxiv.org/pdf/2410.19586">DivSLT</a>)</span>
         </div>
         <div class="news-item">
           <span class="news-date">2026/04/15</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">One paper accepted by ICMR 2026 (AutoAWG)</span>
+          <span class="news-text">One paper accepted by ICMR 2026 (<a href="https://arxiv.org/abs/2604.18993">AutoAWG</a>)</span>
         </div>
         <div class="news-item">
           <span class="news-date">2026/02/21</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">Four papers accepted by CVPR 2026 (DriveLaW, DGGT, UFO, ParkGaussian)</span>
+          <span class="news-text">Four papers accepted by CVPR 2026 (<a href="https://arxiv.org/abs/2512.23421">DriveLaW</a>, <a href="https://arxiv.org/abs/2512.03004">DGGT</a>, <a href="https://arxiv.org/abs/2602.20943">UFO</a>, <a href="https://arxiv.org/abs/2601.01386">ParkGaussian</a>)</span>
         </div>
         <div class="news-item">
           <span class="news-date">2026/01/26</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">Three papers accepted by ICLR 2026 (Dream4Drive, ReCogDrive, WorldSplat)</span>
+          <span class="news-text">Three papers accepted by ICLR 2026 (<a href="https://arxiv.org/abs/2510.19195">Dream4Drive</a>, <a href="https://arxiv.org/abs/2506.08052">ReCogDrive</a>, <a href="https://arxiv.org/abs/2509.23402">WorldSplat</a>)</span>
         </div>
         <div class="news-item">
           <span class="news-date">2025/11/25</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">One paper accepted by TPAMI (Street Gaussians)</span>
+          <span class="news-text">One paper accepted by TPAMI (<a href="https://arxiv.org/pdf/2401.01339">Street Gaussians</a>)</span>
         </div>
         <div class="news-item">
           <span class="news-date">2025/11/08</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">Two papers accepted by AAAI 2026 (BAT, CorrectAD/Delphi)</span>
+          <span class="news-text">Two papers accepted by AAAI 2026 (<a href="https://arxiv.org/abs/2503.03256">BAT</a>, <a href="https://arxiv.org/abs/2511.13297">CorrectAD/Delphi</a>)</span>
         </div>
         <div class="news-item">
           <span class="news-date">2025/09/18</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">Two papers accepted by NeurIPS 2025 (Genesis, Pixel-perfect Depth)</span>
+          <span class="news-text">Two papers accepted by NeurIPS 2025 (<a href="https://arxiv.org/abs/2506.07497">Genesis</a>, <a href="https://arxiv.org/abs/2510.07316">Pixel-perfect Depth</a>)</span>
         </div>
         <div class="news-item">
           <span class="news-date">2025/09/15</span>
@@ -141,27 +111,27 @@
         <div class="news-item">
           <span class="news-date">2025/06/26</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">One paper accepted by ICCV 2025 (3DRealCar)</span>
+          <span class="news-text">One paper accepted by ICCV 2025 (<a href="https://arxiv.org/abs/2406.04875">3DRealCar</a>)</span>
         </div>
         <div class="news-item">
           <span class="news-date">2025/06/16</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">One paper accepted by IROS 2025 as oral presentation (PosePilot)</span>
+          <span class="news-text">One paper accepted by IROS 2025 as oral presentation (<a href="https://arxiv.org/abs/2505.01729">PosePilot</a>)</span>
         </div>
         <div class="news-item">
           <span class="news-date">2025/05/01</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">One paper accepted by ICML 2025 (S2-Track)</span>
+          <span class="news-text">One paper accepted by ICML 2025 (<a href="https://arxiv.org/abs/2406.02147">S2-Track</a>)</span>
         </div>
         <div class="news-item">
           <span class="news-date">2024/12/20</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">One paper accepted by RA-L (DreamCar)</span>
+          <span class="news-text">One paper accepted by RA-L (<a href="https://arxiv.org/abs/2407.16988">DreamCar</a>)</span>
         </div>
         <div class="news-item">
           <span class="news-date">2024/12/10</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">One paper accepted by AAAI 2025 (BEV-TSR)</span>
+          <span class="news-text">One paper accepted by AAAI 2025 (<a href="https://arxiv.org/abs/2401.01065">BEV-TSR</a>)</span>
         </div>
         <div class="news-item">
           <span class="news-date">2024/08/16</span>
@@ -171,8 +141,10 @@
         <div class="news-item">
           <span class="news-date">2024/07/04</span>
           <span class="news-badge">🎉</span>
-          <span class="news-text">Three papers accepted by ECCV 2024 (StreetGaussians, OpenSight, TOD3Cap)</span>
+          <span class="news-text">Three papers accepted by ECCV 2024 (<a href="https://arxiv.org/abs/2401.01339">StreetGaussians</a>, <a href="https://arxiv.org/pdf/2312.08876">OpenSight</a>, <a href="https://arxiv.org/abs/2403.19589">TOD3Cap</a>)</span>
         </div>
+      </div>
+        <p class="news-hint">Scroll for earlier updates ↓</p>
       </div>
     </div>
   </section>
@@ -181,8 +153,6 @@
   <section id="publications" class="section">
     <div class="container">
       <h2 class="section-title">Publications</h2>
-
-      <p class="pub-note">† Project Leader</p>
 
       <!-- Tab Buttons -->
       <div class="pub-tabs">
@@ -754,7 +724,7 @@
               <p class="pub-authors">Hu Zhang, Jianhua Xu, Tao Tang, <strong>Haiyang Sun</strong>, Xin Yu, Zi Huang, Kaicheng Yu</p>
               <p class="pub-venue">ECCV 2024</p>
               <div class="pub-links">
-                <a href="https://arxiv.org/abs/2407.16988" class="pub-link">Paper</a>
+                <a href="https://arxiv.org/pdf/2312.08876" class="pub-link">Paper</a>
               </div>
             </div>
           </div>
@@ -769,7 +739,7 @@
               <p class="pub-authors">Xin Shen, Lei Shen, Shaozu Yuan, Heming Du, <strong>Haiyang Sun</strong>, Xin Yu</p>
               <p class="pub-venue">IJCV</p>
               <div class="pub-links">
-                <a href="https://arxiv.org/abs/2503.03256" class="pub-link">Paper</a>
+                <a href="https://arxiv.org/pdf/2410.19586" class="pub-link">Paper</a>
               </div>
             </div>
           </div>
